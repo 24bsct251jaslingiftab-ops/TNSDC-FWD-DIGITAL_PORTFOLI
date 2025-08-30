@@ -1,0 +1,93 @@
+/* Styling for the main quiz container */
+
+.quiz-container {
+
+    max-width: 600px;
+
+    margin: 50px auto;
+
+    padding: 20px;
+
+    background-color: #fff;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Styling for question text */
+
+.question {
+
+    font-size: 1.5em;
+
+    color: #333;
+
+    margin-bottom: 20px;
+
+}
+
+/* Styling for answer options */
+
+.option-list li {
+
+    list-style: none;
+
+    margin-bottom: 10px;
+
+}
+
+.option-list label {
+
+    display: block;
+
+    padding: 12px;
+
+    background-color: #f0f0f0;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+}
+
+.option-list label:hover {
+
+    background-color: #e0e0e0;
+
+}
+
+/* Styling for the submit button */
+
+.submit-btn {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 15px;
+
+    background-color: #007bff;
+
+    color: #fff;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-size: 1.1em;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+}
+
+.submit-btn:hover {
+
+    background-color: #0056b3;
+
+}
